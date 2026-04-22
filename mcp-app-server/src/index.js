@@ -69,7 +69,7 @@ var shapeIndex = null;
 if (fs.existsSync(shapeIndexPath))
 {
   shapeIndex = JSON.parse(fs.readFileSync(shapeIndexPath, "utf-8"));
-  console.log("Shape index: " + shapeIndex.length + " shapes");
+  console.error("Shape index: " + shapeIndex.length + " shapes");
 }
 
 // Pre-build the HTML once
