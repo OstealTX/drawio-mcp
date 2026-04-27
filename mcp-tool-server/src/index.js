@@ -13,7 +13,7 @@ import { createRequire } from "module";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
-const postprocessModule = require("./postprocessor/postprocess.js");
+const postprocessModule = require("../../postprocessor/postprocess.js");
 const DRAWIO_BASE_URL = "https://app.diagrams.net/";
 
 // Read the shared XML reference once at startup (single source of truth).
@@ -380,3 +380,4 @@ main().catch((error) =>
   console.error("Fatal error:", error);
   process.exit(1);
 });
+
